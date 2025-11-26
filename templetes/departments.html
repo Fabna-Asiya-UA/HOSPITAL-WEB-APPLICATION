@@ -1,0 +1,24 @@
+{% extends "base.html"%}
+
+{% block title %}
+departments
+{% endblock %}
+
+{% block content %}
+ <h1 style=" color: darkgreen; text-align: center;" >Our Departments </h1> 
+<!-- <h2 style="background-color: lightblue; color: darkgreen;">cardiology</h2>
+<h3 style="background-color: white; color: darkcyan;">Providing advanced heart care and cardiac treatments with expert cardiologists and modern technology</h3>
+<h2 style="background-color: lightblue; color: darkgreen;">Neurology</h2>
+<h3 style="background-color: white; color: darkcyan;">Comprehensive care for brain and nervous system disorders with experienced neurologists</h3>
+<h2 style="background-color: lightblue; color: darkgreen;">Pediatrics</h2>
+<h3 style="background-color: white; color: darkcyan;">Dedicated to child health and development with compassionate pediatric care</h3>  -->
+
+<hr>
+{% for d in dept %}
+<div class="mx-auto w-50 text-center  p-3 my-5 border-warning rounded" style="background-color: rgb(20, 32, 74); color: white;">
+  <h3>{{d.dep_name}}</h3>
+  <p>{{d.dep_descriptions}}</p>
+</div>
+{% endfor %}
+
+{%endblock%}
